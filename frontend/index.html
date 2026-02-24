@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PsicoFinancial</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div id="toast-container"></div>
+
+  <main id="login-view" class="centered">
+    <form id="login-form" class="card auth-card">
+      <h1>PsicoFinancial</h1>
+      <p>Controle financeiro para psicólogos.</p>
+      <label>Email <input id="email" type="email" required value="demo@psicofinancial.com" /></label>
+      <label>Senha <input id="password" type="password" required value="123456" /></label>
+      <button type="submit">Entrar</button>
+    </form>
+  </main>
+
+  <div id="app-view" class="app hidden">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">PSICO</div>
+      <nav id="menu"></nav>
+      <button id="toggle-theme" class="ghost">Modo claro/escuro</button>
+    </aside>
+
+    <section class="content">
+      <header class="topbar">
+        <button id="toggle-sidebar" class="ghost">☰</button>
+        <h2 id="page-title">Dashboard</h2>
+        <button id="btn-generate-notifications" class="ghost">Atualizar alertas</button>
+      </header>
+
+      <div id="skeleton" class="skeleton-grid hidden">
+        <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
+      </div>
+
+      <section id="page-dashboard" class="page"></section>
+      <section id="page-clients" class="page hidden"></section>
+      <section id="page-sessions" class="page hidden"></section>
+      <section id="page-plans" class="page hidden"></section>
+      <section id="page-finance" class="page hidden"></section>
+      <section id="page-reports" class="page hidden"></section>
+      <section id="page-settings" class="page hidden"></section>
+    </section>
+
+    <nav id="mobile-menu" class="mobile-menu"></nav>
+  </div>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-card">
+      <h3 id="modal-title"></h3>
+      <div id="modal-body"></div>
+      <div class="row end">
+        <button id="modal-close" class="ghost">Fechar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/utils.js"></script>
+  <script src="assets/js/components.js"></script>
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
